@@ -32,4 +32,4 @@ class TestGenRPCBundleFactory(unittest.TestCase):
             GenRPCBundleFactory.create_bundle(options)
 
     def test_get_version(self) -> None:
-        self.assertEqual(GenRPCBundleFactory.get_version(), '1.0.5')
+        self.assertEqual(GenRPCBundleFactory.get_version(), '1.0.6')

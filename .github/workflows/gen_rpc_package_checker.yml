@@ -1,17 +1,17 @@
 name: gen_rpc_package_checker
 on:
   push:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_rpc/**'
       - 'tests/**'
-      - 'setup.py'
+      - 'pyproject.toml'
   pull_request:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_rpc/**'
       - 'tests/**'
-      - 'setup.py'
+      - 'pyproject.toml'
 jobs:
   build:
     runs-on: ubuntu-latest

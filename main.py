@@ -4,7 +4,7 @@
 Module
     main.py
 Copyright
-    Copyright (C) 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     gen_rpc is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -21,16 +21,16 @@ Info
 
 from __future__ import annotations
 
-from sys import exit
+from sys import exit as sys_exit
 
 from gen_rpc.engine import GenRPC
 from gen_rpc.setup.factory import GenRPCBundleFactory
 
 __author__ = 'Vladimir Roncevic'
-__copyright__ = '(C) 2026, https://vroncevic.github.io/gen_rpc'
+__copyright__ = '(C) 2027, https://vroncevic.github.io/gen_rpc'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/gen_rpc/blob/dev/LICENSE'
-__version__ = '1.0.5'
+__version__ = '1.0.6'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -55,4 +55,4 @@ if __name__ == '__main__':
         :exit code: 0 if successful, 1 otherwise.
         :exceptions: None
     '''
-    exit(0 if main() else 1)
+    sys_exit(0 if main() else 1)

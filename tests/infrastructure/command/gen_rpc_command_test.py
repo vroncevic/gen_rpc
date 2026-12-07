@@ -55,3 +55,8 @@ class TestGenRPCCommand(unittest.TestCase):
         definition = GenRPCCommandDefinition()
         executor = GenRPCCommandExecutor(definition)
         self.assertTrue(isinstance(str(executor), str))
+
+    def test_executor_get_definition(self) -> None:
+        definition = GenRPCCommandDefinition()
+        executor = GenRPCCommandExecutor(definition)
+        self.assertEqual(executor.get_definition(), definition)
