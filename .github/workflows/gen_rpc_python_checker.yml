@@ -2,16 +2,13 @@ name: gen_rpc_python_checker
 
 on:
   push:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_rpc/**/*.py'
-      - 'setup.py'
   pull_request:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_rpc/**/*.py'
-      - 'setup.py'
-
 permissions:
   contents: read
 
